@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Marksheet Form</title>
+    
+<style>
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+      padding: 8px;
+      text-align: center;
+}
+</style>
+</head>
+<body>
+<h1>Mid Marksheet</h1>
+<table style="width:90%">
+  <tr>
+    <th>Student name</th>
+    <th>English</th>
+    <th>Urdu</th>
+    <th>MAth</th>
+    <th>Marks</th>
+    <th>Per</th>
+  </tr>
+  <tr>
+   <td id="name">Bisma</td>
+    <td id="eng"></td>
+     <td id="urdu"> </td>
+    <td id="math"></td>
+    <td id="mark"></td>
+    <td id="per"></td> 
+  </tr>
+</table>
+ <script>
+
+  
+    
+    
+
+    let urdu = Number(prompt("Enter your urdu marks"));
+    document.getElementById('urdu').innerHTML= +urdu;
+
+    let math = Number(prompt("Enter your math marks"));
+    document.getElementById('math').innerHTML= +math;
+
+    let eng = Number(prompt("Enter your eng marks"));
+    document.getElementById('eng').innerHTML= +eng;
+
+    let mark = eng + urdu + math;
+    document.getElementById('mark').innerHTML= +mark;
+
+    let total=300;
+    let per=mark*100/total;
+    document.getElementById('per').innerHTML= +per;
+
+</script>
+</body>
+</html>
